@@ -9,10 +9,10 @@ import { WhyVivant } from "@/components/home/WhyVivant";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Vivant Custom Woodcraft | Custom Cabinetry and Millwork for Builders",
+    absolute: "Vivant Custom Woodcraft | Custom Cabinetry for Builders",
   },
   description:
-    "Custom cabinetry and architectural millwork for custom home builders, general contractors, and remodeling companies. Based in Credit River, Minnesota.",
+    "Custom cabinetry for custom home builders, general contractors, and remodeling companies. Based in Credit River, Minnesota.",
 };
 
 export default function HomePage() {

@@ -72,20 +72,6 @@ export const capabilities: Capability[] = [
     home: false,
   },
   {
-    slug: "millwork",
-    title: "Architectural millwork",
-    summary:
-      "Interior doors, wood paneling, and related millwork that finishes the rooms around the cabinetry.",
-    description:
-      "Millwork is coordinated with the cabinetry so the profiles and finishes belong to the same house. The photographs show interior doors and wood paneling from completed work.",
-    image: "/images/northgate/290.jpg",
-    alt: "Wood barn doors and a passage door in a bedroom.",
-    width: 1800,
-    height: 1200,
-    category: "millwork",
-    home: true,
-  },
-  {
     slug: "woodwork",
     title: "Custom woodwork",
     summary:
@@ -96,7 +82,7 @@ export const capabilities: Capability[] = [
     alt: "Close view of a stained cabinet face, a raised panel, and dark cup pulls.",
     width: 4032,
     height: 3024,
-    category: "millwork",
+    category: "specialty",
     home: false,
   },
 ];

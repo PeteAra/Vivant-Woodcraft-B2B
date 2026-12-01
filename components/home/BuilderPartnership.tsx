@@ -16,7 +16,7 @@ export function BuilderPartnership() {
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-bg-elevated/80">
             Vivant welcomes conversations with builders and contractors who want
-            a shop for custom cabinetry and millwork. Bring an upcoming house, a
+            a shop for custom cabinetry. Bring an upcoming house, a
             remodel, or a question about how a scope might be built.
           </p>
         </Reveal>

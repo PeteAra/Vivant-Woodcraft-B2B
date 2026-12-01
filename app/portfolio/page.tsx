@@ -7,7 +7,7 @@ import { PageHero } from "@/components/ui/PageHero";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Photography of custom cabinetry and millwork by Vivant Custom Woodcraft, for builders reviewing completed residential work.",
+    "Photography of custom cabinetry by Vivant Custom Woodcraft, for builders reviewing completed residential work.",
 };
 
 export default function PortfolioPage() {
@@ -15,10 +15,10 @@ export default function PortfolioPage() {
     <>
       <PageHero
         eyebrow="Work"
-        title="Completed cabinetry and millwork."
-        lede="Kitchens, baths, built-ins, bars, and millwork from completed residential work."
-        image="/images/northgate/354.jpg"
-        alt="Kitchen island and white cabinetry beside a bank of windows."
+        title="Completed cabinetry."
+        lede="Kitchens, baths, built-ins, and bars from completed residential work."
+        image="/images/northgate/210.jpg"
+        alt="Bathroom with a freestanding tub, a glass shower, and the edge of a white vanity."
       />
       <div className="pt-10">
         <Suspense fallback={<p className="px-6 py-16 text-ink-muted">Loading work…</p>}>

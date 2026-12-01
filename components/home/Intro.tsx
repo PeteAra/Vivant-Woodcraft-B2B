@@ -14,14 +14,14 @@ export function Intro() {
         </Reveal>
         <Reveal className="lg:col-span-6 lg:col-start-7" delay={0.08}>
           <p className="text-lg leading-relaxed text-ink-muted">
-            Vivant Custom Woodcraft is a custom cabinetry and millwork company
+            Vivant Custom Woodcraft is a custom cabinetry company
             in {siteConfig.location.city}, {siteConfig.location.state}.{" "}
             {siteConfig.owner} works with residential builders and contractors
             who need the woodwork to match the standard of the house.
           </p>
           <p className="mt-5 leading-relaxed text-ink-muted">
             The work is fitted to the architecture of each project: painted and
-            stained kitchens, bath vanities, built-in storage, bars, doors, and
+            stained kitchens, bath vanities, built-in storage, bars, and
             related woodwork. The aim is a finished room that looks considered,
             and a working relationship that stays direct.
           </p>

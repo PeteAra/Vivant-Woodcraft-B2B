@@ -12,14 +12,22 @@ export function Footer() {
             Custom Woodcraft
           </p>
           <p className="mt-5 max-w-xs text-sm leading-relaxed text-ink-muted">
-            Custom cabinetry and millwork for builders and contractors.{" "}
+            Custom cabinetry for builders and contractors.{" "}
             {siteConfig.location.city}, {siteConfig.location.state}.
           </p>
         </div>
         <nav aria-label="Footer" className="flex flex-col gap-2 text-sm">
           {siteConfig.nav.map((item) => (
-            <Link key={item.href} href={item.href} className="text-ink-muted hover:text-ink">
+            <Link
+              key={item.href}
+              href={item.href}
+              className="group relative w-fit text-ink-muted transition-colors hover:text-ink"
+            >
               {item.label}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-0.5 left-0 h-px w-full origin-left scale-x-0 bg-wood transition-transform duration-300 group-hover:scale-x-100! group-focus-visible:scale-x-100! motion-reduce:transition-none"
+              />
             </Link>
           ))}
         </nav>

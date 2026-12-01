@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "Capabilities",
   description:
-    "Custom kitchens, bathroom vanities, built-ins, specialty cabinetry, architectural millwork, and related woodwork for residential builders.",
+    "Custom kitchens, bathroom vanities, built-ins, specialty cabinetry, and related woodwork for residential builders.",
 };
 
 export default function CapabilitiesPage() {
@@ -18,7 +18,7 @@ export default function CapabilitiesPage() {
     <>
       <PageHero
         eyebrow="Capabilities"
-        title="Cabinetry and millwork for residential construction."
+        title="Cabinetry for residential construction."
         lede="A look at the kinds of work Vivant builds for builders and remodeling companies."
         image="/images/northgate/372.jpg"
         alt="Range wall with white shaker drawers, a stone surround, and a metal hood."

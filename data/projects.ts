@@ -10,7 +10,6 @@ export const categories = [
   { id: "bathroom", label: "Baths" },
   { id: "built-ins", label: "Built-ins" },
   { id: "specialty", label: "Specialty" },
-  { id: "millwork", label: "Millwork" },
 ] as const;
 
 export type Category = (typeof categories)[number]["id"];
@@ -66,7 +65,7 @@ export const projects: Project[] = [
     summary:
       "Kitchen, bath, storage, bar, and interior woodwork for one residence.",
     description:
-      "Cabinetry and woodwork photographed throughout a residence: a painted kitchen with a stained island, pantry and laundry storage, several bathroom vanities, a walk-in closet, a wet bar, and interior wood doors. Stone, beams, and furnishings in these rooms are part of the finished house.",
+      "Cabinetry and woodwork photographed throughout a residence: a painted kitchen with a stained island, pantry and laundry storage, several bathroom vanities, a walk-in closet, and a wet bar. Stone, beams, and furnishings in these rooms are part of the finished house.",
     published: true,
     images: [
       photo(
@@ -76,7 +75,6 @@ export const projects: Project[] = [
         "kitchen",
         1800,
         1200,
-        { featured: true },
       ),
       photo(
         "/images/northgate/354.jpg",
@@ -85,7 +83,6 @@ export const projects: Project[] = [
         "kitchen",
         1800,
         1199,
-        { featured: true },
       ),
       photo(
         "/images/northgate/372.jpg",
@@ -110,7 +107,6 @@ export const projects: Project[] = [
         "bathroom",
         1800,
         1200,
-        { featured: true },
       ),
       photo(
         "/images/northgate/248.jpg",
@@ -159,7 +155,6 @@ export const projects: Project[] = [
         "built-ins",
         1800,
         1200,
-        { featured: true },
       ),
       photo(
         "/images/northgate/107.jpg",
@@ -176,6 +171,7 @@ export const projects: Project[] = [
         "built-ins",
         1800,
         1200,
+        { featured: true },
       ),
       photo(
         "/images/northgate/088.jpg",
@@ -222,17 +218,19 @@ export const projects: Project[] = [
         "/images/northgate/290.jpg",
         "221010_12371 Northgate_290.jpg",
         "Wood barn doors and a passage door opening to a dresser alcove.",
-        "millwork",
+        "specialty",
         1800,
         1200,
+        { published: false },
       ),
       photo(
         "/images/northgate/283.jpg",
         "221010_12371 Northgate_283.jpg",
         "Plank-style wood doors and a dresser in a bedroom.",
-        "millwork",
+        "specialty",
         1800,
         1200,
+        { published: false },
       ),
     ],
   },
@@ -429,7 +427,7 @@ export function projectMatchesCategory(project: Project, category: Category | "a
 }
 
 /** Strongest Northgate frames for the homepage sequence, in display order. */
-export const homepageFeaturedIds = ["362.jpg", "160.jpg", "176.jpg", "354.jpg"] as const;
+export const homepageFeaturedIds = ["095.jpg", "160.jpg", "107.jpg", "248.jpg"] as const;
 
 export function homepageFeatured() {
   const northgate = getPublishedProject("northgate");

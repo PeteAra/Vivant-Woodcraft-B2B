@@ -6,7 +6,7 @@ import { siteConfig } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Call Rodney Vivant at 612-282-8259 in Credit River, Minnesota, to discuss cabinetry and millwork for a residential project.",
+    "Call Rodney Vivant at 612-282-8259 in Credit River, Minnesota, to discuss cabinetry for a residential project.",
 };
 
 export default function ContactPage() {

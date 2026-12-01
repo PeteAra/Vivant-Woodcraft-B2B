@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { craftDetail } from "@/data/projects";
 import { siteConfig } from "@/data/site";
 import { Button } from "@/components/ui/Button";
 import { Frame } from "@/components/ui/Frame";
@@ -10,7 +9,7 @@ import { Section } from "@/components/ui/Section";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Rodney Vivant and Vivant Custom Woodcraft, a custom cabinetry and millwork company in Credit River, Minnesota, working with residential builders.",
+    "Rodney Vivant and Vivant Custom Woodcraft, a custom cabinetry company in Credit River, Minnesota, working with residential builders.",
 };
 
 export default function AboutPage() {
@@ -19,8 +18,8 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title="Craft, and a direct working relationship."
-        image="/images/northgate/290.jpg"
-        alt="Wood barn doors and a passage door in a bedroom."
+        image="/images/northgate/315.jpg"
+        alt="Bathroom vanity in a red-stained finish, with wood paneling beside the shower."
       />
       <Section>
         <div className="grid gap-14 lg:grid-cols-12">
@@ -31,7 +30,7 @@ export default function AboutPage() {
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
               {siteConfig.owner} leads {siteConfig.name} from{" "}
               {siteConfig.location.city}, {siteConfig.location.state}. The company
-              builds custom cabinetry and architectural millwork for residential
+              builds custom cabinetry for residential
               construction, and works with builders who care how the finished
               rooms look.
             </p>
@@ -46,18 +45,16 @@ export default function AboutPage() {
             </div>
           </Reveal>
           <Reveal className="lg:col-span-5 lg:col-start-8" delay={0.08}>
-            {craftDetail.published ? (
-              <Frame
-                src={craftDetail.src}
-                alt={craftDetail.alt}
-                width={craftDetail.width}
-                height={craftDetail.height}
-                sizes="(min-width: 1024px) 36vw, 100vw"
-                portraitClassName="w-full"
-              />
-            ) : null}
+            <Frame
+              src="/images/northgate/213.jpg"
+              alt="Powder room with a white vanity, a dark display cabinet, and a second sink beyond."
+              width={1800}
+              height={3033}
+              sizes="(min-width: 1024px) 36vw, 100vw"
+              portraitClassName="w-full"
+            />
             {siteConfig.showRecognition ? (
-              <div className={craftDetail.published ? "mt-12" : ""}>
+              <div className="mt-12">
                 <h2 className="text-xs uppercase tracking-[0.2em] text-accent">Recognition</h2>
                 <ul className="mt-6">
                   {siteConfig.recognition.map((award) => (

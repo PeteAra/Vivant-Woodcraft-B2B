@@ -4,7 +4,7 @@ import { Reveal } from "@/components/ui/Reveal";
 const reasons = [
   {
     title: "Custom craftsmanship",
-    body: "Cabinets and millwork are built for the specific house, including custom sizes, profiles, and one-off pieces.",
+    body: "Cabinets are built for the specific house, including custom sizes, profiles, and one-off pieces.",
   },
   {
     title: "Architectural detail",

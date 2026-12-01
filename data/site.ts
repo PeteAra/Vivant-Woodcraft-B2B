@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Vivant Custom Woodcraft",
   shortName: "Vivant",
-  tagline: "Custom Cabinetry and Millwork for Builders",
+  tagline: "Custom Cabinetry for Builders",
   description:
-    "Custom cabinetry and architectural millwork for custom home builders, general contractors, and remodeling companies. Based in Credit River, Minnesota.",
+    "Custom cabinetry for custom home builders, general contractors, and remodeling companies. Based in Credit River, Minnesota.",
   location: {
     city: "Credit River",
     state: "Minnesota",
@@ -64,7 +64,6 @@ export const projectTypes = [
   { value: "bathroom", label: "Bathroom vanity" },
   { value: "built-ins", label: "Built-ins and storage" },
   { value: "specialty", label: "Specialty cabinetry" },
-  { value: "millwork", label: "Architectural millwork" },
   { value: "multiple", label: "Several of these" },
   { value: "other", label: "Something else" },
 ] as const;
