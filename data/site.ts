@@ -18,8 +18,8 @@ export const siteConfig = {
    * Kept null so canonical URLs are not invented.
    */
   siteUrl: null as string | null,
-  /** Prior-site recognition. Hidden until Rodney wants it on the page. */
-  showRecognition: false,
+  /** Awards Rodney keeps on the shop wall. Shown on the About page. */
+  showRecognition: true,
   recognition: [
     {
       year: "2002",

@@ -244,18 +244,27 @@ export function Header() {
           transform: open ? `translateX(${offset}px)` : "translateX(100%)",
         }}
       >
-        <div className="flex flex-col gap-1">
-          {siteConfig.nav.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="w-fit py-2 font-display text-4xl text-ink underline decoration-transparent decoration-1 underline-offset-8 transition-colors hover:text-walnut hover:decoration-walnut focus-visible:text-walnut focus-visible:decoration-walnut"
-              onClick={closeMenu}
-            >
-              {item.label}
-            </Link>
-          ))}
-          <Button href="/contact" className="mt-6 self-start" onClick={closeMenu}>
+        <div className="flex h-full flex-col items-center justify-center gap-1 text-center">
+          {[{ label: "Home", href: "/" }, ...siteConfig.nav].map((item) => {
+            const active =
+              item.href === "/portfolio"
+                ? pathname.startsWith("/portfolio")
+                : pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+                className={`w-fit py-2 font-display text-4xl underline decoration-1 underline-offset-8 transition-colors hover:text-walnut hover:decoration-walnut focus-visible:text-walnut focus-visible:decoration-walnut ${
+                  active ? "text-walnut decoration-walnut" : "text-ink decoration-transparent"
+                }`}
+                onClick={closeMenu}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+          <Button href="/contact" className="mt-6" onClick={closeMenu}>
             Discuss a Project
           </Button>
         </div>

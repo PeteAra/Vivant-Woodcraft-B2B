@@ -53,27 +53,27 @@ export default function AboutPage() {
               sizes="(min-width: 1024px) 36vw, 100vw"
               portraitClassName="w-full"
             />
-            {siteConfig.showRecognition ? (
-              <div className="mt-12">
-                <h2 className="text-xs uppercase tracking-[0.2em] text-accent">Recognition</h2>
-                <ul className="mt-6">
-                  {siteConfig.recognition.map((award) => (
-                    <li
-                      key={`${award.year}-${award.title}`}
-                      className="border-b border-border py-4"
-                    >
-                      <p className="font-display text-2xl text-ink">
-                        {award.year ? `${award.year} — ` : ""}
-                        {award.title}
-                      </p>
-                      <p className="mt-1 text-sm text-ink-muted">{award.org}</p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
           </Reveal>
         </div>
+        {siteConfig.showRecognition ? (
+          <div className="mt-20 max-w-3xl border-t border-border pt-14">
+            <h2 className="text-xs uppercase tracking-[0.2em] text-accent">Recognition</h2>
+            <ul className="mt-6">
+              {siteConfig.recognition.map((award) => (
+                <li
+                  key={`${award.year}-${award.title}`}
+                  className="border-b border-border py-4"
+                >
+                  <p className="font-display text-2xl text-ink">
+                    {award.year ? `${award.year} — ` : ""}
+                    {award.title}
+                  </p>
+                  <p className="mt-1 text-sm text-ink-muted">{award.org}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
       </Section>
     </>
   );
