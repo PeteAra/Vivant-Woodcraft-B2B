@@ -19,27 +19,29 @@ type ButtonProps = {
   variant?: Variant;
   className?: string;
   href?: string;
-} & Omit<ComponentProps<"button">, "className" | "children">;
+  onClick?: () => void;
+} & Omit<ComponentProps<"button">, "className" | "children" | "onClick">;
 
 export function Button({
   children,
   variant = "primary",
   className = "",
   href,
+  onClick,
   ...props
 }: ButtonProps) {
   const classes = `${base} ${variants[variant]} ${className}`;
 
   if (href) {
     return (
-      <Link href={href} className={classes} onClick={props.onClick}>
+      <Link href={href} className={classes} onClick={onClick}>
         {children}
       </Link>
     );
   }
 
   return (
-    <button className={classes} {...props}>
+    <button className={classes} onClick={onClick} {...props}>
       {children}
     </button>
   );
