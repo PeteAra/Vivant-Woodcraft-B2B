@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/data/site";
@@ -49,17 +50,32 @@ export function Header() {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 md:h-20 lg:px-8">
-        <Link href="/" className={`leading-none ${brand}`} onClick={() => setOpenPath(null)}>
-          <span className="block font-display text-[1.7rem] tracking-tight">
-            {siteConfig.shortName}
-          </span>
-          <span
-            className={`mt-1 block text-[0.62rem] uppercase tracking-[0.22em] ${
-              solid ? "text-ink-muted" : "text-bg-elevated/75"
+        <Link
+          href="/"
+          className="relative inline-flex h-14 w-[6.3rem] shrink-0 items-center md:h-[4.5rem] md:w-[8.1rem]"
+          aria-label={siteConfig.name}
+          onClick={() => setOpenPath(null)}
+        >
+          <Image
+            src="/images/logo-mark.png"
+            alt=""
+            fill
+            priority
+            sizes="130px"
+            className={`object-contain object-left transition-opacity duration-300 ${
+              solid ? "opacity-100" : "opacity-0"
             }`}
-          >
-            Custom Woodcraft
-          </span>
+          />
+          <Image
+            src="/images/logo-mark-white.png"
+            alt=""
+            fill
+            priority
+            sizes="130px"
+            className={`object-contain object-left transition-opacity duration-300 ${
+              solid ? "opacity-0" : "opacity-100"
+            }`}
+          />
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
