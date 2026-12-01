@@ -50,7 +50,7 @@ export function ContactForm() {
       const data = (await response.json()) as { error?: string; ok?: boolean };
       if (!response.ok || !data.ok) {
         setStatus("error");
-        setFormError(data.error ?? "The form could not be checked. Call Rodney instead.");
+        setFormError(data.error ?? "The note could not be sent. Call Rodney instead.");
         return;
       }
       setStatus("success");
@@ -63,11 +63,10 @@ export function ContactForm() {
   if (status === "success") {
     return (
       <div className="border border-border bg-bg-elevated px-6 py-10 md:px-10" role="status">
-        <p className="text-xs uppercase tracking-[0.2em] text-accent">Noted on this page</p>
-        <h2 className="mt-3 font-display text-4xl text-ink">Call Rodney to continue.</h2>
+        <p className="text-xs uppercase tracking-[0.2em] text-accent">Sent</p>
+        <h2 className="mt-3 font-display text-4xl text-ink">Rodney has the note.</h2>
         <p className="mt-4 leading-relaxed text-ink-muted">
-          Email from this form is not connected yet, so this note was not sent to
-          an inbox. The sure way to reach him is by phone.
+          He can reply to the email you entered. You can also call.
         </p>
         <a
           href={siteConfig.phoneHref}
@@ -194,11 +193,11 @@ export function ContactForm() {
         disabled={status === "submitting"}
         className="mt-2 inline-flex items-center justify-center self-start bg-accent px-7 py-3.5 text-sm tracking-wide text-bg-elevated transition-colors hover:bg-accent-hover disabled:opacity-50"
       >
-        {status === "submitting" ? "Checking…" : "Leave a project note"}
+        {status === "submitting" ? "Sending…" : "Send the note"}
       </button>
       <p className="text-sm leading-relaxed text-ink-muted">
-        This form checks your details and does not send email yet. For a live
-        conversation, call {siteConfig.phone}.
+        Rodney receives this note by email. For a live conversation, call{" "}
+        {siteConfig.phone}.
       </p>
     </form>
   );
